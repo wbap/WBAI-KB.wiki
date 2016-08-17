@@ -5,6 +5,8 @@
 * [[Requests for Research]]: WBAIとして推進したい研究のリスト
 
 
+***
+
 関連サイト：
 
 ■ [全脳アーキテクチャ勉強会](http://www.sig-agi.org/wba)
