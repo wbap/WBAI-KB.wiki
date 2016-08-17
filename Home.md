@@ -2,7 +2,7 @@
 
  [[全脳アーキテクチャ]]に関するさまざまな知識を記述します。
 
-[[Requests for Research]]
+* [[Requests for Research]]: WBAIとして推進したい研究のリスト
 
 
 関連サイト：
