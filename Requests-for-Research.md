@@ -16,4 +16,4 @@
 
 
 
-参考[Open AIのrequests-for-research](https://openai.com/requests-for-research/)
+参考： [Open AIのrequests-for-research](https://openai.com/requests-for-research/)
