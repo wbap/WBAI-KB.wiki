@@ -10,6 +10,15 @@
 * LIS VR結合
 議論スレッド：  [lis](https://sig-wba.slack.com/messages/lis/)
 
+* 仮想盲導犬
+
+* レゴの組み立てを学ぶ
+
+* PredNetの並列分散化
+
+* 海馬モデルとPredNetの結合
+
+
 
 
 
