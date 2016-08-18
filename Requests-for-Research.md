@@ -2,13 +2,11 @@
 
 
 * [視線の移動を伴うPredNet](https://github.com/wbap/WBAI-KB/wiki/%E8%A6%96%E7%B7%9A%E3%81%AE%E7%A7%BB%E5%8B%95%E3%82%92%E4%BC%B4%E3%81%86PredNet)
-* LIS-Gym結合
-議論スレッド：  [lis](https://sig-wba.slack.com/messages/lis/)
+* LIS-Gym結合　(議論スレッド：  [lis](https://sig-wba.slack.com/messages/lis/))
 
 * PredNet強化学習統合
 
-* LIS VR結合
-議論スレッド：  [lis](https://sig-wba.slack.com/messages/lis/)
+* LIS VR結合　(議論スレッド：  [lis](https://sig-wba.slack.com/messages/lis/))
 
 * 仮想盲導犬
 
