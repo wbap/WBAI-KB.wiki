@@ -1,9 +1,7 @@
 # WBAIの研究開発項目
 
 
-* 視覚PredNet
-**議論スレッド： [deep-prednet](https://sig-wba.slack.com/messages/deep-prednet/)
-
+* 視覚の移動を伴うPredNet
 * LIS-Gym結合
 議論スレッド：  [lis](https://sig-wba.slack.com/messages/lis/)
 
