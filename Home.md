@@ -7,6 +7,8 @@
 
 ***
 
+■ [全脳アーキテクチャ参照モデル](https://github.com/wbap/WBA_jp/wiki) (別Wiki)
+
 関連サイト：
 
 ■ [全脳アーキテクチャ勉強会](http://www.sig-agi.org/wba)
