@@ -17,9 +17,6 @@
 
 * 海馬モデルとPredNetの結合
 
-
-
-
-
-
 参考： [Open AIのrequests-for-research](https://openai.com/requests-for-research/)
+
+※ 議論スレッドは Slack 上にあります。ご興味のある方は[こちら](http://wba-initiative.org/contact/) まで 
