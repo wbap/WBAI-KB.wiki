@@ -25,3 +25,5 @@
 ■ [全脳アーキテクチャFacebookページ](https://www.facebook.com/groups/whole.brain.architecture/)
 
 ■ [全脳アーキテクチャ若手の会Facebookページ](https://www.facebook.com/groups/713921892010595/)
+
+■ [汎用人工知能と技術的特異点](http://www.sig-agi.org/)
