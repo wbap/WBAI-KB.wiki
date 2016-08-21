@@ -10,7 +10,7 @@
 
 * 仮想盲導犬
 
-* [マニュアルを見てレゴを組み立てるAI](https://slack-files.com/files-pri-safe/T1JRR1CV7-F1U41NLLW/2016-0721-___5___sig-wba_________________.pdf?c=1471528672-921f78444d47164b533417ae117d86f0fea6c43d)
+* マニュアルを見てレゴを組み立てるAI
 　(議論スレッド：  [general](https://sig-wba.slack.com/messages/general/))
 
 * PredNetの並列分散化
