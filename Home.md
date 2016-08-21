@@ -18,6 +18,8 @@
 
 ■ [全脳アーキテクチャ・イニシアティブ](http://wba-initiative.org/)
 
+■ [全脳アーキテクチャ若手の会](http://wbawakate.jp/)
+
 ■ [全脳アーキテクチャ勉強会](http://www.sig-agi.org/wba)
 
 ■ [全脳アーキテクチャFacebookページ](https://www.facebook.com/groups/whole.brain.architecture/)
