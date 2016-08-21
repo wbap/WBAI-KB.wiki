@@ -11,6 +11,12 @@
 
 関連サイト：
 
+■ [全脳アーキテクチャ・イニシアティブWiki](http://wba-initiative.org/wiki/start)
+
+■ [WBAI English Wiki](http://wba-initiative.org/wiki/en/)
+
+■ [全脳アーキテクチャ・イニシアティブ](http://wba-initiative.org/)
+
 ■ [全脳アーキテクチャ勉強会](http://www.sig-agi.org/wba)
 
 ■ [全脳アーキテクチャFacebookページ](https://www.facebook.com/groups/whole.brain.architecture/)
