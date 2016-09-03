@@ -17,6 +17,8 @@
 
 * 海馬モデルとPredNetの結合
 
+* [全脳アーキテクチャ参照モデル](https://github.com/wbap/WBA_jp/wiki) (別Wiki)
+
 参考： [Open AIのrequests-for-research](https://openai.com/requests-for-research/)
 
 ※ 議論スレッドは Slack 上にあります。ご興味のある方は[こちら](http://wba-initiative.org/contact/) まで 
