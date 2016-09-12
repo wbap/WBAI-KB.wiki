@@ -5,6 +5,8 @@
 
 ■ [[Requests for Research]]: WBAIとして推進したい研究のリスト
 
+■ [[LISv2]]
+
 ***
 
 ■ [全脳アーキテクチャ参照モデル](https://github.com/wbap/WBA_jp/wiki) (別Wiki)
