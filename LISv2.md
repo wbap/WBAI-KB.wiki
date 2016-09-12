@@ -1,4 +1,4 @@
-# LIS (Life in Silico) ver2
+# LIS (Life in Silico) 
 =============
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1708549/14311902/c6ce61ec-fc24-11e5-8018-5e3aaf98b6d3.png)
