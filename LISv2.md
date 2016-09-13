@@ -56,20 +56,21 @@ download data:
 ./fetch.sh
 ```
 
-Next, run python module as a server.
+Open unity-sample-environment with Unity and load Scenes/Sample.
+
+![screenshot from 2016-04-06 18 08 31](https://cloud.githubusercontent.com/assets/1708549/14311462/990e607e-fc22-11e5-84cf-26c049482afc.png)
+
+Press Start Button. 
+
+![screenshot from 2016-04-06 18 09 36](https://cloud.githubusercontent.com/assets/1708549/14311518/c309f8f2-fc22-11e5-937c-abd0d227d307.png)
+
+Next, run python module as a client.This will take a few minutes for loading caffe model.
 
 ```
 cd python-agent
 python server.py
 ```
 
-Open unity-sample-environment with Unity and load Scenes/Sample.
-
-![screenshot from 2016-04-06 18 08 31](https://cloud.githubusercontent.com/assets/1708549/14311462/990e607e-fc22-11e5-84cf-26c049482afc.png)
-
-Press Start Buttn. This will take a few minuts for loading caffe model.
-
-![screenshot from 2016-04-06 18 09 36](https://cloud.githubusercontent.com/assets/1708549/14311518/c309f8f2-fc22-11e5-937c-abd0d227d307.png)
 
 You can watch reward history:
 
