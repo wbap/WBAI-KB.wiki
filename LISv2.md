@@ -62,15 +62,14 @@ Open unity-sample-environment with Unity and load Scenes/Sample.
 
 Press Start Button. 
 
-![screenshot from 2016-04-06 18 09 36](https://cloud.githubusercontent.com/assets/1708549/14311518/c309f8f2-fc22-11e5-937c-abd0d227d307.png)
+![2016-09-13 10 28 14](https://cloud.githubusercontent.com/assets/21034484/18458604/342c6eaa-799d-11e6-987b-cbc06b00f497.png)
 
 Next, run python module as a client.This will take a few minutes for loading caffe model.
 
 ```
-cd python-agent
-python server.py
+cd gym_client/examples/agents
+python Lis_dqn.py
 ```
-
 
 You can watch reward history:
 
