@@ -1,5 +1,8 @@
 # LIS (Life in Silico) ver2
 =============
+LIS (Life In Silico) is a framework that makes intelligent agents _live_ in a virtual environment.  
+LIS version 2 uses [Unity Game Engine](https://unity3d.com) for the virtual environment and [OpenAI Gym](https://gym.openai.com) for the learning agent framework.
+
 
 ![screenshot](https://cloud.githubusercontent.com/assets/1708549/14311902/c6ce61ec-fc24-11e5-8018-5e3aaf98b6d3.png)
 
