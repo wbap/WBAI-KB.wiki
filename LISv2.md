@@ -87,31 +87,13 @@ This graph is a "sample" scene result. It takes about 6 hours on GPU Machine.
 
 [SampleLikesAndDislikes scene result movie](https://www.youtube.com/watch?v=IERCgdG1_fw)
 
-## Multi Agent
-This is supported only SYNC mode. ASYNC mode is not supprted.
- 
-Start multi agent server:
-
-```
-cd python-agent
-python multi_agent.py --agent-count=2
-```
-Next, open unity-sample-environment and load Scenes/SampleMultiAgent.
-
-
-You can watch reward history:
-
-```
-python plot_reward_log.py --log-file=reward_0.log
-```
-
 ## System Configuration
 
-- Client: Unity
-- Server: python module
+- Client: python module(gym)
+- Server: Unity
 - Communication: Socket (WebSocket over TCP) using MessagePack
 
-<img width="300" alt="2016-04-09 4 14 49" src="https://cloud.githubusercontent.com/assets/1708549/14394932/bbd77756-fe09-11e5-89ba-da7834c2a39e.png">
+<img width="300" alt="2016-04-09 4 14 49" src="https://cloud.githubusercontent.com/assets/21034484/18440301/9265bbf2-7943-11e6-93a5-93d49d98f8d6.png">
 
 ## Tips
 ### Simulate faster
