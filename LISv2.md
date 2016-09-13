@@ -68,7 +68,7 @@ Next, run python module as a client.This will take a few minutes for loading caf
 
 ```
 cd gym_client/examples/agents
-python Lis_dqn.py
+PYTHONPATH=../../ python Lis_dqn.py
 ```
 
 You can watch reward history:
