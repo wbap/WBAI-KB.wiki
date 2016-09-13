@@ -74,7 +74,7 @@ PYTHONPATH=../../ python Lis_dqn.py
 You can watch reward history:
 
 ```
-cd python-agent
+cd gym_client/examples/agents
 python plot_reward_log.py
 ```
 
