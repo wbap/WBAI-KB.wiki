@@ -58,7 +58,7 @@ download data:
 
 Open unity-sample-environment with Unity and load Scenes/Sample.
 
-![2016-09-13 10 22 09](https://cloud.githubusercontent.com/assets/21034484/18458441/1ead30ba-799c-11e6-8a25-de541a0e8360.png)
+![2016-09-13 10 27 53](https://cloud.githubusercontent.com/assets/21034484/18458591/0d40c912-799d-11e6-88da-5af8018fc784.png)
 
 Press Start Button. 
 
