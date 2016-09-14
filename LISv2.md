@@ -7,7 +7,7 @@ LIS version 2 uses [Unity Game Engine](https://unity3d.com) for the virtual envi
 ![screenshot](https://cloud.githubusercontent.com/assets/1708549/14311902/c6ce61ec-fc24-11e5-8018-5e3aaf98b6d3.png)
 
 ## Algorithm
-<img width="371" alt="2016-04-08 19 00 14" src="https://cloud.githubusercontent.com/assets/1708549/14380751/2fec7856-fdbc-11e5-9ac0-17650fc74f34.png">
+<img width="470" alt="Lisv2algorithm" src="https://cloud.githubusercontent.com/assets/21034484/18500782/accc85a0-7a85-11e6-8957-cfc9cd87fdc6.png">
 
 ### Algorithm Reference 
 + Mnih, V. et al. Human-level control through deep reinforcement learning. Nature 518, 529–533 (2015)
