@@ -15,7 +15,7 @@
 
 * PredNetの並列分散化
 
-* 海馬モデルとPredNetの結合
+* 海馬モデル（[大澤モデル](https://3ab19bd4-a-62cb3a1a-s-sites.googlegroups.com/site/sigagi14/sig-agi/events/sig-agi-03/publications/SIG-AGI-003-05.pdf)）とPredNetの結合
 
 * [全脳アーキテクチャ参照モデル](https://github.com/wbap/WBA_jp/wiki) (別Wiki)
 
