@@ -1,3 +1,6 @@
+# [Project AGI](https://agi.io/)との共同RFR（研究依頼）
+* [こちらのページ](https://wba-initiative.org/rfr/)を参照ください。
+
 # WBAI研究開発項目
 
 
